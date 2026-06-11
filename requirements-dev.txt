@@ -1,0 +1,33 @@
+# Дополнительные зависимости для разработки
+
+# Основные (обязательные)
+aiogram==3.4.1
+python-dotenv==1.0.0
+
+# Для интеграции с БД
+# psycopg2-binary==2.9.9  # PostgreSQL
+# pymongo==4.6.0  # MongoDB
+# sqlalchemy==2.0.23  # ORM
+
+# Для платежей
+# stripe==7.4.0  # Stripe API
+
+# Для логирования и мониторинга
+# sentry-sdk==1.38.0  # Error tracking
+
+# Для тестирования
+# pytest==7.4.3
+# pytest-asyncio==0.21.1
+# pytest-mock==3.12.0
+
+# Качество кода
+# black==23.12.0  # Code formatter
+# pylint==3.0.3  # Code linter
+# mypy==1.7.1  # Type checker
+
+# Документация
+# sphinx==7.2.6  # Documentation generator
+
+# Для разработки
+# jupyter==1.0.0  # Interactive notebooks
+# ipython==8.18.1  # Enhanced Python shell

@@ -1,0 +1,13 @@
+[
+  {
+    "order_id": "ORD20260611142800",
+    "user_id": 6437680524,
+    "timestamp": "2026-06-11T14:28:00.595372",
+    "product": null,
+    "price": 1299,
+    "customer_name": "💻 MacBook Air M3",
+    "customer_phone": "998555953",
+    "delivery_address": "Среглеи строитель 8-6",
+    "status": "new"
+  }
+]
